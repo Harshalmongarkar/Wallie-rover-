@@ -1,6 +1,6 @@
 # WALL-E Replica Rover 🤖
 
-A school project replicating **WALL-E** with a unique **three-wheel-per-side rocker design** that lets it climb hard terrain like stairs. The rover is dual-Arduino controlled, RC/Bluetooth operated, and features a moving head, obstacle sensing, and a live status display.
+A 1st year engineering project replicating **WALL-E** with a unique **three-wheel-per-side rocker design** that lets it climb hard terrain like stairs. The rover is dual-Arduino controlled, RC/Bluetooth operated, and features a moving head, obstacle sensing, and a live status display.
 
 ---
 
@@ -91,4 +91,4 @@ Slave Arduino Mega connected to the HC-05 Bluetooth module and the 12x2 I2C LCD 
 
 ---
 
-*Built as a school project — replicating WALL-E's design and personality while solving real terrain-climbing challenges with a 3-wheel mechanism.*
+*Built as a 1st year engineering project — replicating WALL-E's design and personality while solving real terrain-climbing challenges with a 3-wheel mechanism.*
